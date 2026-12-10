@@ -14,7 +14,7 @@
   "dependencies": {
     "@voice/log": "workspace:*",
     "openai": "^7.55.0",
-    "ws": "^8.22.2"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
